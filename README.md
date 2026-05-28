@@ -1,10 +1,10 @@
-# STM32-vscode
+# stm32-vscode-skill
 
 English | [中文](#中文说明)
 
 ## Overview
 
-STM32-vscode is a Codex Skill for checking, configuring, and troubleshooting STM32 Keil MDK projects that are edited in VS Code and built or flashed through Keil uVision, EIDE, ST-Link, J-Link, or related tools.
+stm32-vscode-skill is a Codex Skill for checking, configuring, and troubleshooting STM32 Keil MDK projects that are edited in VS Code and built or flashed through Keil uVision, EIDE, ST-Link, J-Link, or related tools.
 
 It focuses on a common embedded workflow: keep Keil as the trusted build and flash backend, while using VS Code as the main editor for a cleaner, more efficient coding experience.
 
@@ -103,7 +103,7 @@ Successful flashing proves that the image was downloaded and verified. It does n
 
 ## 简介
 
-STM32-vscode 是一个 Codex Skill，用来检查、配置和排查 STM32 Keil MDK 工程在 VS Code 中进行代码编写、编译和烧录时遇到的问题。它适用于 Keil uVision、EIDE、ST-Link、J-Link 等常见 STM32 开发流程。
+stm32-vscode-skill 是一个 Codex Skill，用来检查、配置和排查 STM32 Keil MDK 工程在 VS Code 中进行代码编写、编译和烧录时遇到的问题。它适用于 Keil uVision、EIDE、ST-Link、J-Link 等常见 STM32 开发流程。
 
 它的核心思路是：**用 VS Code 写代码，用 Keil 作为可靠的编译和烧录后端**。
 
