@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32-vscode"
+  short_description: "检查并配置 STM32 Keil 工程在 VS Code 中的编辑、构建和烧录。"
+  default_prompt: "检查当前 STM32 Keil/VS Code 工程配置，定位 IntelliSense、编译或烧录问题并修复。"

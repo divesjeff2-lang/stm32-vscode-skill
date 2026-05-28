@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+!skill/stm32-vscode/agents/openai.yaml
